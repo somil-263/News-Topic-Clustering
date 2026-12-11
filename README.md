@@ -2,7 +2,7 @@
 
 An end-to-end **Unsupervised NLP & Machine Learning** pipeline and interactive **Streamlit** web application that discovers latent news topics from raw text without using labeled training data.
 
-🔗 **Live Demo:** [Streamlit App](YOUR_STREAMLIT_APP_URL)
+🔗 **Live Demo:** [Streamlit App](https://news-topic-clustering.streamlit.app/)
 
 ---
 
